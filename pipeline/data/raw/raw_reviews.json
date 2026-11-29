@@ -1,5 +1,86 @@
 [
   {
+    "id": "7840d37b-76a0-4848-9462-15f09a88881b",
+    "userName": "Apiwe Jaun",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLAob8Sz9vhce6zxDIKlu2HWEvvc-mnRMjO_H6CrVcHjJposA=mo",
+    "date": "2026-11-28T05:55:52.163Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7840d37b-76a0-4848-9462-15f09a88881b",
+    "title": null,
+    "text": "utter nonsense",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "35a5d5e3-db84-48e1-8811-b1e60ce5c8b9",
+    "userName": "Ezee Mimo Beatz",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVNncbi1CKt6WqODsBeTEcVY7DRYn1YjDzzG9eawDWXSV1kPl9V",
+    "date": "2026-11-27T19:38:26.310Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=35a5d5e3-db84-48e1-8811-b1e60ce5c8b9",
+    "title": null,
+    "text": "Great App",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "0e32c552-dcf4-49f8-9510-59ab22e013dd",
+    "userName": "Mugesh M",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWO2rYK5kIFpY1caSN478JYufv9RggOM82HECPdY3I3d3rtw9Vl",
+    "date": "2026-11-27T16:08:20.652Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0e32c552-dcf4-49f8-9510-59ab22e013dd",
+    "title": null,
+    "text": "excellent",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_presence",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_intrusiveness",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "b2c5c0be-e592-48d8-b725-16aef967a0ed",
+    "userName": "Mohammed Tanzeem",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUI42ajYjH49kSFwBWpCnR70Wnz8mv1MZd1ygxt24L8LiYdjYoW",
+    "date": "2026-11-27T15:26:56.851Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b2c5c0be-e592-48d8-b725-16aef967a0ed",
+    "title": null,
+    "text": "good.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "c8c6b51a-2261-4108-9a53-5846660b889c",
     "userName": "Raman Gupta",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWC4mlnq_vW8xTd0AhAPpNalwlqdyPjUQwSHuwCb3UY7hOzyBMM",
@@ -4857,7 +4938,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUS2VwgOng3IcyMXER6p7CzlyC4m95Gd_OlNt7gUnpBK-D_4M5k",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVZpXU06VaDlZGBd9aldF4HsND15fNSLIcldb1wiOPGwjk_MdcZ",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -19640,87 +19721,6 @@
     "text": "Sometimes open the app and showing not installed",
     "replyDate": "2022-07-31T15:50:00.725Z",
     "replyText": "Thank you very much for your review!!!",
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "be0aa19f-c732-4507-a636-52c138a2f3fe",
-    "userName": "Yallu Jagandabhavi",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocL70uRbpk9epoVcOHJiU8EnHZE2KEsuhkzaPNTIdUAUmUqHHQ=mo",
-    "date": "2026-07-14T11:40:41.609Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=be0aa19f-c732-4507-a636-52c138a2f3fe",
-    "title": null,
-    "text": "❤️",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_usability",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_battery_heat",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "9f5985d8-632e-4c78-b2c2-14f05de44f96",
-    "userName": "Nitin Pandey",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVbFwGGQnQ5Ih72Y9UcU8akNZsRHKI3mrusT7uA2JbEU3OytDQ",
-    "date": "2026-07-14T09:10:24.588Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9f5985d8-632e-4c78-b2c2-14f05de44f96",
-    "title": null,
-    "text": "To early picks done and pick up time varies by 15-20 minutes despite having same cab mates boarding every day",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "50dfeecd-8027-495c-92cb-414e3cec0de6",
-    "userName": "Anil Kumar",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWpgiIYERnApxnvxdVTIkWSp_wW6JO33cQvt9tY29YK3hMystGc",
-    "date": "2026-07-14T04:32:34.535Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=50dfeecd-8027-495c-92cb-414e3cec0de6",
-    "title": null,
-    "text": "good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "e1791572-c72a-4e9f-bbae-a5934556b7b9",
-    "userName": "rajat rathore",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWbEKDwBb5UWvUzdnOW_xv-0qGX-idwEt8rz3sTrMlWkemF29LRYg",
-    "date": "2026-07-14T02:34:44.580Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e1791572-c72a-4e9f-bbae-a5934556b7b9",
-    "title": null,
-    "text": "Good",
-    "replyDate": null,
-    "replyText": null,
     "version": "12.15.0",
     "thumbsUp": 0,
     "criterias": [],
