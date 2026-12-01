@@ -8,18 +8,18 @@
   "missingDateCount": 0,
   "invalidRatingCount": 0,
   "emptyTextCount": 0,
-  "earliestDate": "2026-07-14T20:26:04.480Z",
-  "latestDate": "2026-11-28T15:34:57.555Z",
+  "earliestDate": "2026-07-14T23:39:17.362Z",
+  "latestDate": "2026-11-30T18:44:23.229Z",
   "ratingDistribution": {
-    "5_star": 662,
-    "4_star": 42,
+    "5_star": 661,
+    "4_star": 41,
     "3_star": 24,
-    "2_star": 37,
-    "1_star": 235
+    "2_star": 38,
+    "1_star": 236
   },
   "ratingCategoryDistribution": {
-    "positive": 704,
+    "positive": 702,
     "neutral": 24,
-    "negative": 272
+    "negative": 274
   }
 }
