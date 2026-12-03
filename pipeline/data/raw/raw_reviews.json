@@ -1,5 +1,163 @@
 [
   {
+    "id": "f34dc2d4-911d-4b34-9e37-41bd9510dee4",
+    "userName": "Nandkumar Andhare",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXFtMXShA-fe13oKLZxmu6xcdvbnbCGoJVok6kpU7No0nKTEU4",
+    "date": "2026-12-01T18:30:36.140Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f34dc2d4-911d-4b34-9e37-41bd9510dee4",
+    "title": null,
+    "text": "good",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "39e41f94-3f23-4312-a73b-556f4d454643",
+    "userName": "Rifat Saba",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVHYiUyks42ZuCVEQ585lLN6H0ykE2-NXxru_PWN_aMczp6rlFC",
+    "date": "2026-12-01T17:08:43.711Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=39e41f94-3f23-4312-a73b-556f4d454643",
+    "title": null,
+    "text": "Poor Service, fussy loggings and drops, unsuportive customer care executive. Bad Management",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.22.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_stability",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "e436fde1-3b4a-4a50-9aec-dec74d94950d",
+    "userName": "Preethi J",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLQgLBQIwHPmeDOLnrTlCQ1JidEZWW3gHGQMJXS4T3b60yj6A=mo",
+    "date": "2026-12-01T15:27:28.366Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e436fde1-3b4a-4a50-9aec-dec74d94950d",
+    "title": null,
+    "text": "worst app ever Always have issues Map won't sync Most of the time errors out Automated messages never sync when boarding and deboarding",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_visual_appeal",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_presence",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "cf846fae-dee5-4d22-aeb6-fa7363e09b28",
+    "userName": "HADIS KHAN",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJ8sqjUbeVGGx8yvAi-w0Ot2oBiKoLlRKL5_VsEg-USSKWpVg=mo",
+    "date": "2026-12-01T13:16:38.800Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cf846fae-dee5-4d22-aeb6-fa7363e09b28",
+    "title": null,
+    "text": "I am working in Teleperformance and my employee ID is 6352778, but the transport facility is very pathetic, and the people in charge of the transport facility manage it very badly.They don't think about the employee journey.Yesterday I was in the cab for around 3 hours, and most importantly, they don't bother about the service they provide to employees. They club the routes for their own benefit, not for the employees' benefit and also they don't bother about it any employees reached office late",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "a31b6cc9-6708-4238-923e-0805d0469d3a",
+    "userName": "Sanyam Malhan",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUKKN17wfanhQYyD70O-IpH6cDPmIYhvscgsWIJU9Z6460I-6ceyg",
+    "date": "2026-12-01T05:59:22.296Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a31b6cc9-6708-4238-923e-0805d0469d3a",
+    "title": null,
+    "text": "It's a good app which made my experience of daily commute convenient.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_phase1_current_speed",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_phase1_rating_drivers",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_phase1_voice_actions",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "83febdcb-c401-47b6-a777-1dce8024e327",
+    "userName": "RAJEEV SHARMA",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJwSTKA0VVKuvoEISszJa6XL6ZHpjIPIKdiDOErDX1bQs_KkXuS=mo",
+    "date": "2026-12-01T05:27:43.250Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=83febdcb-c401-47b6-a777-1dce8024e327",
+    "title": null,
+    "text": "Worst Service Provider, super worst app every time just moving and moving. have already updated it many times.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.12.3",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "106e9ef6-1cfc-4454-8873-5b070193eb93",
+    "userName": "Sayanta Itsmê",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV3Rvgz6V31q7Bu24TKXecFfUX_I1z3s0VPSQG8V1AUTyjV184WYA",
+    "date": "2026-11-30T21:37:04.720Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=106e9ef6-1cfc-4454-8873-5b070193eb93",
+    "title": null,
+    "text": "nice app",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.23.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "0076f67c-414b-4fb5-9342-f4b0b870d109",
     "userName": "Manu kumar",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjX6doQa-vBOHC6KV0dsqaQAA6y-HiOBLVVhpIYPm_3SOdiDlwdo",
@@ -19592,138 +19750,6 @@
         "rating": 3
       }
     ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "d630b62a-9b1b-4599-ad60-60db1c33bf4a",
-    "userName": "Vaibhav Raina",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWN2hshaXkinLjpr0PFU_3x6gJZyhfGK8aHcGUN-fHuq4-_40zq",
-    "date": "2026-07-15T08:05:11.625Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=d630b62a-9b1b-4599-ad60-60db1c33bf4a",
-    "title": null,
-    "text": "excellent service",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "ecf3d203-34c4-467b-8ab9-8c3999e61376",
-    "userName": "Prashant Kale",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXGc62haozBWGViL2d_KomZxnvt1qM_6bHolLzEqjpdffpS5yW6aA",
-    "date": "2026-07-15T07:07:39.783Z",
-    "score": 4,
-    "scoreText": "4",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ecf3d203-34c4-467b-8ab9-8c3999e61376",
-    "title": null,
-    "text": "App is very good but still room for improvement. Need to give acces tobuser for No Show option. so that cab driver should get notification and 2nd is user should have access to make his default.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_battery_efficiency",
-        "rating": 3
-      },
-      {
-        "criteria": "vaf_app_quality_visual_appeal",
-        "rating": 2
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "aec2d443-fc54-4a4a-9238-428cf05e19f0",
-    "userName": "Sunil Avvaru",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUt5fl5b9AI5m9oDjjDGNl4pQ2SNMhEQzvcisKpakiNTD2wb2Qr",
-    "date": "2026-07-15T05:33:17.930Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=aec2d443-fc54-4a4a-9238-428cf05e19f0",
-    "title": null,
-    "text": "good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b2024930-0e37-4afe-b087-8e7ae45b6685",
-    "userName": "Pawan Mehra",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocL_GTfH4KKKT9MnbUBPxzQdAfFXOnB7x-qqh157tUJosG4gbQ=mo",
-    "date": "2026-07-15T03:39:55.283Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b2024930-0e37-4afe-b087-8e7ae45b6685",
-    "title": null,
-    "text": "good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.14.1",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "fd4e8200-294d-4877-b4f5-b1e12528ce8d",
-    "userName": "prasanna rao",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXzPmx0hccyMG_MwbKneX33sVWo74kEvM2cF3S3O9N09oSyM6ehrQ",
-    "date": "2026-07-15T02:13:48.827Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=fd4e8200-294d-4877-b4f5-b1e12528ce8d",
-    "title": null,
-    "text": "does not let you book a bus if location accuracy is off. why do you need location accuracy? are you going to bring the bus to my house? well it does not even let you scan QR code now without location accuracy. thanks guys. any more ways you can make your app more useless?",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.14.1",
-    "thumbsUp": 2,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "fe0cd629-e1ff-4c9c-bb2b-489adebe88c7",
-    "userName": "Dnyaneshwar Mule",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKSp5I13ovQumPvujk8tVqHvbX1KoKVauiJhsVvZGd0JoGzAJ4C=mo",
-    "date": "2026-07-15T00:58:22.220Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=fe0cd629-e1ff-4c9c-bb2b-489adebe88c7",
-    "title": null,
-    "text": "Nice Service",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "760cc5ba-26c9-48c6-8e86-13fdb106d7e7",
-    "userName": "kamal wadke",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUBdbfLYdkhBGFg7uFDl8fpC47PskaYDOTN3LQuFfQItVQ9tx-1",
-    "date": "2026-07-14T23:39:17.362Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=760cc5ba-26c9-48c6-8e86-13fdb106d7e7",
-    "title": null,
-    "text": "Complaint Regarding Pathetic Transport Service I would like to raise a complaint regarding the pathetic transport service provided today.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 1,
-    "criterias": [],
     "collectedSort": "NEWEST"
   }
 ]
