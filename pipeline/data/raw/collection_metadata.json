@@ -4,9 +4,9 @@
   "language": "en",
   "requestedReviewCount": 1000,
   "retrievedReviewCount": 1000,
-  "collectionTimestamp": "2026-12-06T11:19:39.035Z",
-  "earliestReviewDate": "2026-07-16T16:42:48.151Z",
-  "latestReviewDate": "2026-12-05T08:21:27.363Z",
+  "collectionTimestamp": "2026-12-07T12:35:46.470Z",
+  "earliestReviewDate": "2026-07-16T18:39:23.148Z",
+  "latestReviewDate": "2026-12-05T14:11:07.673Z",
   "sortingMethod": "NEWEST with HELPFULNESS supplement for bounded sample",
   "ratingBreakdown": {
     "5_star": 659,
