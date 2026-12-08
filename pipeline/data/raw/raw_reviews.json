@@ -1,5 +1,78 @@
 [
   {
+    "id": "a0134b5e-b276-4294-8bc7-1281eade9d46",
+    "userName": "Rahul Saini",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJO60EZJnvUUF8w0oXsa16g2tUqdN_SlzbczxVnkWjDNFNfdQ=mo",
+    "date": "2026-12-07T13:08:07.799Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a0134b5e-b276-4294-8bc7-1281eade9d46",
+    "title": null,
+    "text": "After updating the app, I am unable to track my trip. The tracking feature was working fine before the update, but now it seems to have stopped working. Please look into this issue and provide a fix as soon as possible.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 2,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "2f3fb713-a743-43ce-8888-d9a69db9dad7",
+    "userName": "Ansh Jain",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocI7FFFSLp1pfLRk316AtcxZnS2oXX-RgpCSgiRp_cWj0OCk4A=mo",
+    "date": "2026-12-07T11:15:16.801Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2f3fb713-a743-43ce-8888-d9a69db9dad7",
+    "title": null,
+    "text": "my cab is aligned, also received the message but cannot track the cab in The application. suggestions?",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "29842c79-0696-4e23-9925-e05d97eb10aa",
+    "userName": "Akhil Raj707",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUE907W-FV2z8bUZ-t0PLTr2WEMcqOA4-i2ChRUfidKTuanR4k",
+    "date": "2026-12-07T04:46:51.110Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=29842c79-0696-4e23-9925-e05d97eb10aa",
+    "title": null,
+    "text": "very fabulous app",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "4cd6e7e0-faef-4af2-a15d-1289e74f682b",
+    "userName": "Ayushi Rai",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVjzw2ykUbKiK4h6FdlJSyR8sgGaAVrWigIMlOoNXFPEijHvLeK",
+    "date": "2026-12-07T03:46:59.167Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4cd6e7e0-faef-4af2-a15d-1289e74f682b",
+    "title": null,
+    "text": "Not able to open the app",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "8b1d4733-f239-4112-9a79-f45c91a29006",
     "userName": "Vishal Saroj",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIvK9dW3EjJefU5biGvdRMXceBvVlv2nKT1Q-pK04mlNShV9A=mo",
@@ -19632,87 +19705,6 @@
     "replyDate": null,
     "replyText": null,
     "version": null,
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "f4368a93-4ceb-4f14-8e24-e9bcaae0fba6",
-    "userName": "vikram kanojiya",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLwgznyk-77uNIkIig0EV2uSBXYeY6s3ypbwxV1K5kXVq5B7Cj3=mo",
-    "date": "2026-07-17T00:08:44.589Z",
-    "score": 2,
-    "scoreText": "2",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f4368a93-4ceb-4f14-8e24-e9bcaae0fba6",
-    "title": null,
-    "text": "bad",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "69923a9b-c39c-4b50-9d4c-5c3cf4cb669c",
-    "userName": "Atif Shujat",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVcvZlgIZKuxpP_xRugTgs8p0uSu-iaK_i2cBK_DiJC1-Fuqi0w",
-    "date": "2026-07-16T22:20:47.480Z",
-    "score": 4,
-    "scoreText": "4",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=69923a9b-c39c-4b50-9d4c-5c3cf4cb669c",
-    "title": null,
-    "text": "nice app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_ads_intrusiveness",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_battery_efficiency",
-        "rating": 3
-      },
-      {
-        "criteria": "vaf_app_quality_visual_appeal",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "441acd41-939c-4395-9f68-b8097dc8912c",
-    "userName": "Ram Mandava",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXZznMMuesk55EsIU7y0U9Rboxlaiv9oQ1ecBdMoLcdsVAfWkD7",
-    "date": "2026-07-16T21:44:27.998Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=441acd41-939c-4395-9f68-b8097dc8912c",
-    "title": null,
-    "text": "good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.14.1",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "3cb9246d-4a68-4d44-8113-b2fe8a4fda1e",
-    "userName": "Jai Prakash Singh",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK2BPCXC9Pbb5LIC-MtxlqIXGVjtiSPsotG_XLgfjchYnStmQ=mo",
-    "date": "2026-07-16T18:39:23.148Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=3cb9246d-4a68-4d44-8113-b2fe8a4fda1e",
-    "title": null,
-    "text": "grateful all team members",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
     "thumbsUp": 0,
     "criterias": [],
     "collectedSort": "NEWEST"
