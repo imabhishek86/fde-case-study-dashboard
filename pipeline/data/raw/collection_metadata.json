@@ -4,16 +4,16 @@
   "language": "en",
   "requestedReviewCount": 1000,
   "retrievedReviewCount": 1000,
-  "collectionTimestamp": "2026-12-09T15:53:55.594Z",
-  "earliestReviewDate": "2026-07-17T22:40:26.491Z",
-  "latestReviewDate": "2026-12-08T06:05:27.396Z",
+  "collectionTimestamp": "2026-12-10T17:39:09.862Z",
+  "earliestReviewDate": "2026-07-20T08:19:27.135Z",
+  "latestReviewDate": "2026-12-09T13:02:18.814Z",
   "sortingMethod": "NEWEST with HELPFULNESS supplement for bounded sample",
   "ratingBreakdown": {
-    "5_star": 655,
+    "5_star": 652,
     "4_star": 40,
-    "3_star": 25,
+    "3_star": 26,
     "2_star": 34,
-    "1_star": 246
+    "1_star": 248
   },
   "errors": [],
   "note": "This pipeline uses a bounded public sample of Google Play reviews and is subject to public-source availability, pagination limits, rate limits and sampling bias."
