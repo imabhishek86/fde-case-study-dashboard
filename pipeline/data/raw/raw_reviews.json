@@ -1,5 +1,133 @@
 [
   {
+    "id": "ff0cddc6-2d7e-43b9-b95d-ddddce91fea3",
+    "userName": "Prachi Panchal",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJodmflYYpvY8taKQmbkyyanDFt1N1U_U5a_j8P03o2iBFNTQ=mo",
+    "date": "2026-12-10T18:06:03.660Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ff0cddc6-2d7e-43b9-b95d-ddddce91fea3",
+    "title": null,
+    "text": "good",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "d41c46c0-5e2b-4b33-9c55-f6e270dfd77b",
+    "userName": "Shelendra Tiwari",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocI6oPPRvRLAeuz9VW075FBqwVNBH0UOSH1_QTTw7DRGh2c7xQ=mo",
+    "date": "2026-12-10T17:44:25.900Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=d41c46c0-5e2b-4b33-9c55-f6e270dfd77b",
+    "title": null,
+    "text": "Very Responsive and Timely services",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "cb3a87e8-c9ae-49fd-b4c7-e8dcf122bcf3",
+    "userName": "Karthik sonu",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIBqZC3sAmyLgPucbracszy6inOJDmCR46lRBnTy2Vu2M8kyg=mo",
+    "date": "2026-12-10T16:04:19.618Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cb3a87e8-c9ae-49fd-b4c7-e8dcf122bcf3",
+    "title": null,
+    "text": "Superb good app, with nice tracking options.",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "71596c4a-e8a5-421a-844b-0e32a1ac8138",
+    "userName": "Mohan",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJRtpsZBgYvY8uH1M9-Sv32ebpXeInoe_cESRfuLO8RtAFRJ8k=mo",
+    "date": "2026-12-10T15:25:31.595Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=71596c4a-e8a5-421a-844b-0e32a1ac8138",
+    "title": null,
+    "text": "Professional drivers",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_visual_appeal",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_intrusiveness",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "8484d227-13ea-4bc3-b447-82fb8665bdb9",
+    "userName": "Samar Khan",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLY_NF6lMqcDe_W4qQ8jAbz-6vZX_VJBlelnSOep62tDl70fQ=mo",
+    "date": "2026-12-10T07:03:35.508Z",
+    "score": 2,
+    "scoreText": "2",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8484d227-13ea-4bc3-b447-82fb8665bdb9",
+    "title": null,
+    "text": "Do not pick the correct location on his Map. Employees always have a pick up problem.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "cdc99773-d505-41bf-9238-af8389451e8c",
+    "userName": "Renu shakya",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIAIBLTWIh28PXOLDUJmaCtE6Q3KK_MyE7BeL_V9CIDALUHtA=mo",
+    "date": "2026-12-10T05:09:07.128Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cdc99773-d505-41bf-9238-af8389451e8c",
+    "title": null,
+    "text": "This app is very helpful",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "ad0608ff-6a4d-4904-ac74-9cbd63ec36b8",
     "userName": "Mohammad Huzaifa",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIL5isjT0RUV2gIac38-T9YqaTcMufzrg2R-1G3LhgerThdoBDY=mo",
@@ -3944,7 +4072,7 @@
   {
     "id": "2e6e80db-7cc9-4d48-8946-8da6a14e5e3d",
     "userName": "Shiva Pothuganti",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVAa-H9gF8NTZA_1LDIhGJOjle9WmpC8xpqwJkAA-gaxziPNRmMhA",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVfQdXChkM8crNzi2FndI1qAKPOngOGEwAqWNvXNf2NvSItsQo1Zw",
     "date": "2026-11-02T06:40:53.996Z",
     "score": 4,
     "scoreText": "4",
@@ -6181,7 +6309,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.20.0",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -19556,126 +19684,6 @@
     "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=3c8f86f8-32a9-469a-9b5c-ec629570594f",
     "title": null,
     "text": "trusted app ever",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "f77b273e-25da-4e98-9203-80667371aad9",
-    "userName": "Varadaraj",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKfsDKaiM6J-0sTfvtdlnejMo6t-7Mld9YFObAGKhODqt_rGFQ=mo",
-    "date": "2026-07-20T20:52:16.970Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f77b273e-25da-4e98-9203-80667371aad9",
-    "title": null,
-    "text": "very very good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "bc708adf-f8f8-466d-a453-c121a1cdcbcc",
-    "userName": "Kanishk Chowdhury",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUJVz9ipDfkSilaDwD1OlUZOvO9UBb1CQ1gzjpMEn--2-pximAI",
-    "date": "2026-07-20T20:01:17.485Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=bc708adf-f8f8-466d-a453-c121a1cdcbcc",
-    "title": null,
-    "text": "perfect app just the drivers cause problems",
-    "replyDate": null,
-    "replyText": null,
-    "version": null,
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_usability",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_ads_frequency",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_stability",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "24d876c7-ac45-4317-884e-5ee03705f858",
-    "userName": "Akash Pandey",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocL5HSo5osfVmJ5h0JnNOc03_dhGM884AIufPIF7iC5RAHNH7gM=mo",
-    "date": "2026-07-20T19:53:51.583Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=24d876c7-ac45-4317-884e-5ee03705f858",
-    "title": null,
-    "text": "awesome",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "98c4d403-35fa-407f-98f1-533554f02926",
-    "userName": "Amit Patwal",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUfS6TiGCSoEc9EdG4LwBUKuR6NhQcSKQKXcW1pMuh6NnIWGEDLaA",
-    "date": "2026-07-20T17:23:52.768Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=98c4d403-35fa-407f-98f1-533554f02926",
-    "title": null,
-    "text": "Nice app 👍",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "694664cd-ab5c-451f-9df8-4bd0485aa190",
-    "userName": "Murtuza Ahmed",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVts9WnK_VEQle4l7pSvGfQIrLGsjgN__IvKCWD0MNp9LlBBqRh",
-    "date": "2026-07-20T15:10:57.571Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=694664cd-ab5c-451f-9df8-4bd0485aa190",
-    "title": null,
-    "text": "very usable app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.14.1",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "0a4d8cc1-633b-4b87-8e9f-8a0630877431",
-    "userName": "BASHA SHAIK",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU_de7J83b-9eCweHdjSNpMTByMWec3s9M3ObQVsB_2xKvBPwhOng",
-    "date": "2026-07-20T08:19:27.135Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0a4d8cc1-633b-4b87-8e9f-8a0630877431",
-    "title": null,
-    "text": "good",
     "replyDate": null,
     "replyText": null,
     "version": "12.15.0",
