@@ -1,5 +1,52 @@
 [
   {
+    "id": "f5431f64-6655-4b33-95e9-730869d483b8",
+    "userName": "Jean-marcel Lakay",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLHzTY5IPda4Jq9fqIkCaMna6ihYroKuFXXTTuvPiSPozxT2g=mo",
+    "date": "2026-12-11T22:47:35.949Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f5431f64-6655-4b33-95e9-730869d483b8",
+    "title": null,
+    "text": "I was dropped by athlone police station because my driver didnt want to take me home and u was on a 10 o clock shift",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "a2544f97-84c0-430c-acf3-3156e6068258",
+    "userName": "Lydia Williams",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK7MFaQa0UigT5o8QzxMd-NhK4aXGM0gq81BLGBkx4Z4o5DZg=mo",
+    "date": "2026-12-11T21:07:21.623Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a2544f97-84c0-430c-acf3-3156e6068258",
+    "title": null,
+    "text": "nice App",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_battery_efficiency",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "5d081724-1194-4071-bfed-662fe9e5b3e3",
     "userName": "Bala S",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXzfjOTEnky8DDOfFYIhR0L52OJpqjn-2Bxd2OTPt21ea2Ou6wy",
@@ -8626,7 +8673,7 @@
   {
     "id": "ddaff05c-fb9c-4971-b8c7-783330d87658",
     "userName": "Grace S",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVK8h8l5E7clx4Yb9DAAA0v5v32kktq_LeC3MfELc-wEZgCpmQ",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWe6dWKYrIwTkrsOzMK_b_QD9N2AykJoAWqG8og9G515DPVNybT",
     "date": "2026-10-01T03:13:22.750Z",
     "score": 5,
     "scoreText": "5",
@@ -19642,53 +19689,6 @@
     "version": "12.15.0",
     "thumbsUp": 0,
     "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "9ce97b62-9234-43bd-aabe-261ca79b6469",
-    "userName": "Tarun Vats",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocL8ntxvcztd5MYrzqns5RHSSRxNYI0lGukF7jl1wXYMlSbc8w=mo",
-    "date": "2026-07-21T14:07:21.626Z",
-    "score": 4,
-    "scoreText": "4",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9ce97b62-9234-43bd-aabe-261ca79b6469",
-    "title": null,
-    "text": "made mandatory by company .. routing can be better by choosing one side of the road rather than both sides",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "e9fa074b-3898-4cb4-9605-b40032356bab",
-    "userName": "Pramod Sharma",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVWBkLgnedQg_iwdACNpSIQ_glbG4JaXNtDeNJqH0Px8s84F05a",
-    "date": "2026-07-21T13:03:13.130Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e9fa074b-3898-4cb4-9605-b40032356bab",
-    "title": null,
-    "text": "very good experience",
-    "replyDate": null,
-    "replyText": null,
-    "version": "11.4.13",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_ads_intrusiveness",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_usability",
-        "rating": 1
-      }
-    ],
     "collectedSort": "NEWEST"
   }
 ]
