@@ -1,5 +1,35 @@
 [
   {
+    "id": "05730243-7f05-4c0f-884e-04b8681d5c34",
+    "userName": "Sarthak Chhetri",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUs0pMtAyGbmQyO2mcD3C0hCq73FR56ig1TPRtg84G9-ooFALvn",
+    "date": "2026-12-13T11:17:08.446Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=05730243-7f05-4c0f-884e-04b8681d5c34",
+    "title": null,
+    "text": "I’ve never seen such a pathetic app. The cab arrives way earlier than the scheduled time, and on top of that, the drivers don't listen, refuse to wait, and leave before the scheduled time.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_intrusiveness",
+        "rating": 3
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "f5431f64-6655-4b33-95e9-730869d483b8",
     "userName": "Jean-marcel Lakay",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLHzTY5IPda4Jq9fqIkCaMna6ihYroKuFXXTTuvPiSPozxT2g=mo",
@@ -19671,23 +19701,6 @@
     "replyText": null,
     "version": "12.15.0",
     "thumbsUp": 14,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b9901b41-5623-41e6-b0a1-127f9d26fd87",
-    "userName": "Talha Beyi'm",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWrx4VMmfJv1FT-GnT2Rc0EPtS8ly1TzVcPlcj6-1IiVh5GT2VM",
-    "date": "2026-07-21T15:15:52.150Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b9901b41-5623-41e6-b0a1-127f9d26fd87",
-    "title": null,
-    "text": "great service",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
     "criterias": [],
     "collectedSort": "NEWEST"
   }
