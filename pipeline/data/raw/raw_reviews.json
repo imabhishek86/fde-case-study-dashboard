@@ -1,5 +1,44 @@
 [
   {
+    "id": "0cdc61e9-3a17-436b-950c-a6d3624b90fb",
+    "userName": "Ranjithkumar",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKYPV_0PpIByz_Uy0tKJc6jVHTivpDn6FfHmOXx4Y6kJQQlUQ=mo",
+    "date": "2026-12-14T20:20:00.553Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0cdc61e9-3a17-436b-950c-a6d3624b90fb",
+    "title": null,
+    "text": "great experience with this app, very useful",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "a46af1fd-8698-4b2c-b0e5-3172cfb90fc4",
+    "userName": "balaji yekkala",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU6iS3MtLUk-ohKD5N-Z3MtO-SbL7-sTLm8DRtTVi0tOaHSphEDcA",
+    "date": "2026-12-14T02:04:48.206Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a46af1fd-8698-4b2c-b0e5-3172cfb90fc4",
+    "title": null,
+    "text": "wrong clubbing and sequence they will not be supportive",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "05730243-7f05-4c0f-884e-04b8681d5c34",
     "userName": "Sarthak Chhetri",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUs0pMtAyGbmQyO2mcD3C0hCq73FR56ig1TPRtg84G9-ooFALvn",
@@ -12,7 +51,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.24.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [
       {
         "criteria": "vaf_app_quality_usability",
@@ -19668,40 +19707,6 @@
         "rating": 2
       }
     ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "7594f03c-bc52-455a-934b-886b1b8447b0",
-    "userName": "Shaik SALMAN KING",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVtG4OrA0En_hP-zxWIs5AkG6inrau6gG_Mi2DcLuJqaF_AZL8j",
-    "date": "2026-07-21T16:28:59.598Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7594f03c-bc52-455a-934b-886b1b8447b0",
-    "title": null,
-    "text": "super",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "a61886cc-9849-41f4-a8ec-b76cccf5133e",
-    "userName": "Kanthala Raghu",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXxo7SjBxMRgbsabSE39yuJHaRfNFA6aZogEEIXbQiNZ26x7Pp_dw",
-    "date": "2026-07-21T16:24:34.684Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a61886cc-9849-41f4-a8ec-b76cccf5133e",
-    "title": null,
-    "text": "The app load times are becoming crazy it takes 20 seconds to load the content these days. Sometimes I have to force close and reopen the app to get the content to load.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 14,
-    "criterias": [],
     "collectedSort": "NEWEST"
   }
 ]

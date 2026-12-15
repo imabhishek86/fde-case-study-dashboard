@@ -1,5 +1,35 @@
 [
   {
+    "id": "0cdc61e9-3a17-436b-950c-a6d3624b90fb",
+    "userName": "Ranjithkumar",
+    "rating": 5,
+    "text": "great experience with this app, very useful",
+    "cleanedText": "great experience with this app, very useful",
+    "textLength": 43,
+    "ratingCategory": "positive",
+    "date": "2026-12-14T20:20:00.553Z",
+    "reviewDate": "2026-12-14",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "Unspecified",
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "a46af1fd-8698-4b2c-b0e5-3172cfb90fc4",
+    "userName": "balaji yekkala",
+    "rating": 1,
+    "text": "wrong clubbing and sequence they will not be supportive",
+    "cleanedText": "wrong clubbing and sequence they will not be supportive",
+    "textLength": 55,
+    "ratingCategory": "negative",
+    "date": "2026-12-14T02:04:48.206Z",
+    "reviewDate": "2026-12-14",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.24.0",
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "05730243-7f05-4c0f-884e-04b8681d5c34",
     "userName": "Sarthak Chhetri",
     "rating": 1,
@@ -10,7 +40,7 @@
     "date": "2026-12-13T11:17:08.446Z",
     "reviewDate": "2026-12-13",
     "reviewMonth": "2026-12",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.24.0",
     "collectedSort": "NEWEST"
   },
@@ -14966,36 +14996,6 @@
     "reviewDate": "2026-07-21",
     "reviewMonth": "2026-07",
     "thumbsUpCount": 0,
-    "version": "12.15.0",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "7594f03c-bc52-455a-934b-886b1b8447b0",
-    "userName": "Shaik SALMAN KING",
-    "rating": 5,
-    "text": "super",
-    "cleanedText": "super",
-    "textLength": 5,
-    "ratingCategory": "positive",
-    "date": "2026-07-21T16:28:59.598Z",
-    "reviewDate": "2026-07-21",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 0,
-    "version": "12.15.0",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "a61886cc-9849-41f4-a8ec-b76cccf5133e",
-    "userName": "Kanthala Raghu",
-    "rating": 5,
-    "text": "The app load times are becoming crazy it takes 20 seconds to load the content these days. Sometimes I have to force close and reopen the app to get the content to load.",
-    "cleanedText": "The app load times are becoming crazy it takes 20 seconds to load the content these days. Sometimes I have to force close and reopen the app to get the content to load.",
-    "textLength": 168,
-    "ratingCategory": "positive",
-    "date": "2026-07-21T16:24:34.684Z",
-    "reviewDate": "2026-07-21",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 14,
     "version": "12.15.0",
     "collectedSort": "NEWEST"
   }
