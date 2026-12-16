@@ -1,5 +1,39 @@
 [
   {
+    "id": "a4e8f27e-6c22-406b-895e-530749732c9d",
+    "userName": "Kiran Kotari",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWw_mRcGkZr3jOPtnqBsJiXUtQe_-fSsdAqtXAreraZJLVWOZ8",
+    "date": "2026-12-15T12:17:54.958Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a4e8f27e-6c22-406b-895e-530749732c9d",
+    "title": null,
+    "text": "Good",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "43616df5-ae22-44f5-88c9-bf6e4d6b860a",
+    "userName": "Shaik Mehataj Begum",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXtiP5zSnxouaPzGXo-P92JYPg_Cj6bLMqCT6ghbuIrCSV_pMuK",
+    "date": "2026-12-15T00:07:23.821Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=43616df5-ae22-44f5-88c9-bf6e4d6b860a",
+    "title": null,
+    "text": "good",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.24.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "0cdc61e9-3a17-436b-950c-a6d3624b90fb",
     "userName": "Ranjithkumar",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKYPV_0PpIByz_Uy0tKJc6jVHTivpDn6FfHmOXx4Y6kJQQlUQ=mo",
@@ -409,7 +443,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.24.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -643,7 +677,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.24.0",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -895,7 +929,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.24.0",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -976,7 +1010,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.24.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -3703,7 +3737,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.21.0",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -4769,7 +4803,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.20.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -5021,7 +5055,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.20.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -5106,7 +5140,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.20.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [
       {
         "criteria": "vaf_app_quality_ads_intrusiveness",
@@ -6179,7 +6213,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVbkoQCCOpEVCvVtpk9kI2utMHDJ4aQFVp9xjpCoC0QYo6W4d0-",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVDjrqqm25zZRxpww4g7FRxk2-EUUQecziqay0CG9Z7R0oCQHCL",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -6364,7 +6398,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -6492,7 +6526,7 @@
     "replyDate": "2022-09-15T09:41:43.605Z",
     "replyText": "This doesn't seem right. We want to take a closer look at this for you. Please send a note to app@moveinsync.com so we can connect.",
     "version": "12.20.0",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "criterias": [
       {
         "criteria": "vaf_app_quality_usability",
@@ -7259,7 +7293,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -8372,7 +8406,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -8590,7 +8624,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -9525,7 +9559,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -19658,53 +19692,6 @@
       {
         "criteria": "vaf_app_quality_visual_appeal",
         "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b547ffd9-2bb6-4e4a-8437-50237027125a",
-    "userName": "Robert johnson",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV1oXZ9KsWQoix3YC-qCxGttLWqBKIIjNAdym0hOqcs9fixA17g",
-    "date": "2026-07-21T18:25:17.417Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b547ffd9-2bb6-4e4a-8437-50237027125a",
-    "title": null,
-    "text": "good app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b3b64566-798f-42cc-b6a3-ff52e46a86c9",
-    "userName": "Devyash Pundir",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW_NQhBZWAL4BDQOLdEgGNvyCD1OgqS-MEzAifFxAKP-2hUSVW8",
-    "date": "2026-07-21T16:40:24.222Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b3b64566-798f-42cc-b6a3-ff52e46a86c9",
-    "title": null,
-    "text": "Worst service I've ever experienced. I wish I could give 0 stars—they deserve -10000. My logout cab was scheduled for 6 PM. I waited for over 2 hours, calling customer support multiple times. They first told me to wait, then stopped answering my calls. Eventually, I had to walk home exhausted, hungry, and with a headache because no other cabs were available. To make it worse, they marked me as a \"No Show,\" blaming me for their failure. Completely unacceptable.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_visual_appeal",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_usability",
-        "rating": 2
       }
     ],
     "collectedSort": "NEWEST"

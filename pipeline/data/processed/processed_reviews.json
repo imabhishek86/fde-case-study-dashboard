@@ -1,5 +1,35 @@
 [
   {
+    "id": "a4e8f27e-6c22-406b-895e-530749732c9d",
+    "userName": "Kiran Kotari",
+    "rating": 5,
+    "text": "Good",
+    "cleanedText": "Good",
+    "textLength": 4,
+    "ratingCategory": "positive",
+    "date": "2026-12-15T12:17:54.958Z",
+    "reviewDate": "2026-12-15",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.24.0",
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "43616df5-ae22-44f5-88c9-bf6e4d6b860a",
+    "userName": "Shaik Mehataj Begum",
+    "rating": 5,
+    "text": "good",
+    "cleanedText": "good",
+    "textLength": 4,
+    "ratingCategory": "positive",
+    "date": "2026-12-15T00:07:23.821Z",
+    "reviewDate": "2026-12-15",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.24.0",
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "0cdc61e9-3a17-436b-950c-a6d3624b90fb",
     "userName": "Ranjithkumar",
     "rating": 5,
@@ -310,7 +340,7 @@
     "date": "2026-12-09T05:43:30.629Z",
     "reviewDate": "2026-12-09",
     "reviewMonth": "2026-12",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.24.0",
     "collectedSort": "NEWEST"
   },
@@ -505,7 +535,7 @@
     "date": "2026-12-07T13:08:07.799Z",
     "reviewDate": "2026-12-07",
     "reviewMonth": "2026-12",
-    "thumbsUpCount": 2,
+    "thumbsUpCount": 3,
     "version": "12.24.0",
     "collectedSort": "NEWEST"
   },
@@ -700,7 +730,7 @@
     "date": "2026-12-03T02:55:41.266Z",
     "reviewDate": "2026-12-03",
     "reviewMonth": "2026-12",
-    "thumbsUpCount": 1,
+    "thumbsUpCount": 2,
     "version": "12.24.0",
     "collectedSort": "NEWEST"
   },
@@ -760,7 +790,7 @@
     "date": "2026-12-02T05:29:51.335Z",
     "reviewDate": "2026-12-02",
     "reviewMonth": "2026-12",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.24.0",
     "collectedSort": "NEWEST"
   },
@@ -2740,7 +2770,7 @@
     "date": "2026-11-05T01:18:20.426Z",
     "reviewDate": "2026-11-05",
     "reviewMonth": "2026-11",
-    "thumbsUpCount": 1,
+    "thumbsUpCount": 2,
     "version": "12.21.0",
     "collectedSort": "NEWEST"
   },
@@ -3520,7 +3550,7 @@
     "date": "2026-10-28T17:39:15.681Z",
     "reviewDate": "2026-10-28",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.20.0",
     "collectedSort": "NEWEST"
   },
@@ -3715,7 +3745,7 @@
     "date": "2026-10-27T15:21:56.235Z",
     "reviewDate": "2026-10-27",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.20.0",
     "collectedSort": "NEWEST"
   },
@@ -3790,7 +3820,7 @@
     "date": "2026-10-27T01:24:39.268Z",
     "reviewDate": "2026-10-27",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.20.0",
     "collectedSort": "NEWEST"
   },
@@ -4750,7 +4780,7 @@
     "date": "2026-10-16T12:24:45.224Z",
     "reviewDate": "2026-10-16",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 3,
+    "thumbsUpCount": 4,
     "version": "12.19.0",
     "collectedSort": "NEWEST"
   },
@@ -4840,7 +4870,7 @@
     "date": "2026-10-15T12:57:32.204Z",
     "reviewDate": "2026-10-15",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 2,
+    "thumbsUpCount": 3,
     "version": "12.20.0",
     "collectedSort": "NEWEST"
   },
@@ -5455,7 +5485,7 @@
     "date": "2026-10-09T12:41:59.695Z",
     "reviewDate": "2026-10-09",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.19.0",
     "collectedSort": "NEWEST"
   },
@@ -6280,7 +6310,7 @@
     "date": "2026-10-05T02:37:30.899Z",
     "reviewDate": "2026-10-05",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.19.0",
     "collectedSort": "NEWEST"
   },
@@ -6445,7 +6475,7 @@
     "date": "2026-10-02T19:15:17.926Z",
     "reviewDate": "2026-10-02",
     "reviewMonth": "2026-10",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.19.0",
     "collectedSort": "NEWEST"
   },
@@ -7135,7 +7165,7 @@
     "date": "2026-09-24T05:11:17.851Z",
     "reviewDate": "2026-09-24",
     "reviewMonth": "2026-09",
-    "thumbsUpCount": 0,
+    "thumbsUpCount": 1,
     "version": "12.19.0",
     "collectedSort": "NEWEST"
   },
@@ -14963,36 +14993,6 @@
     "textLength": 7,
     "ratingCategory": "positive",
     "date": "2026-07-21T20:35:12.217Z",
-    "reviewDate": "2026-07-21",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 0,
-    "version": "12.15.0",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b547ffd9-2bb6-4e4a-8437-50237027125a",
-    "userName": "Robert johnson",
-    "rating": 5,
-    "text": "good app",
-    "cleanedText": "good app",
-    "textLength": 8,
-    "ratingCategory": "positive",
-    "date": "2026-07-21T18:25:17.417Z",
-    "reviewDate": "2026-07-21",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 0,
-    "version": "12.15.0",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "b3b64566-798f-42cc-b6a3-ff52e46a86c9",
-    "userName": "Devyash Pundir",
-    "rating": 1,
-    "text": "Worst service I've ever experienced. I wish I could give 0 stars—they deserve -10000. My logout cab was scheduled for 6 PM. I waited for over 2 hours, calling customer support multiple times. They first told me to wait, then stopped answering my calls. Eventually, I had to walk home exhausted, hungry, and with a headache because no other cabs were available. To make it worse, they marked me as a \"No Show,\" blaming me for their failure. Completely unacceptable.",
-    "cleanedText": "Worst service I've ever experienced. I wish I could give 0 stars—they deserve -10000. My logout cab was scheduled for 6 PM. I waited for over 2 hours, calling customer support multiple times. They first told me to wait, then stopped answering my calls. Eventually, I had to walk home exhausted, hungry, and with a headache because no other cabs were available. To make it worse, they marked me as a \"No Show,\" blaming me for their failure. Completely unacceptable.",
-    "textLength": 464,
-    "ratingCategory": "negative",
-    "date": "2026-07-21T16:40:24.222Z",
     "reviewDate": "2026-07-21",
     "reviewMonth": "2026-07",
     "thumbsUpCount": 0,
