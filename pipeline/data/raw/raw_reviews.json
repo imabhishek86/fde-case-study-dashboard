@@ -1,5 +1,82 @@
 [
   {
+    "id": "11872344-fdaf-4881-b640-d11792f1a4ba",
+    "userName": "B_30_Neeraj Singh",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjX-xID5xjF046FXaQPZTKEVr2YNJE4ERJmnvIh4jAzOGbiUM4Ip",
+    "date": "2026-12-23T05:14:14.383Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=11872344-fdaf-4881-b640-d11792f1a4ba",
+    "title": null,
+    "text": "best",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "76246d25-fb97-4d4a-8b96-372ddead9592",
+    "userName": "Roshan",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKcYyXB_dHpgd5FZBD-jtw_MiDlPNoq5Wdb2tjw32-RU9GQR0s=mo",
+    "date": "2026-12-23T00:05:07.473Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=76246d25-fb97-4d4a-8b96-372ddead9592",
+    "title": null,
+    "text": "Noice.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_visual_appeal",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_stability",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "fc5b8045-3b49-4e35-bfd1-d6ca743ce97b",
+    "userName": "103 Achal Patil",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWivVZemBhTm1BAHdakQBFadhz4v9SJq6dI-2RY5xnrf710HqNO",
+    "date": "2026-12-22T22:45:20.276Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=fc5b8045-3b49-4e35-bfd1-d6ca743ce97b",
+    "title": null,
+    "text": "nicee service",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 3
+      },
+      {
+        "criteria": "vaf_app_quality_ads_intrusiveness",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "1286a30e-3d88-4d26-8f3a-a9f01ca87cce",
     "userName": "Sonia Pandey",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUyutzEGRPBqtvxlXFy4B_FDIK-Xhf7RXG85Ywg0eHx1-Xq-O6gqw",
@@ -3729,7 +3806,7 @@
   {
     "id": "da2772a3-b2bf-45d1-9f2d-515c45822ca1",
     "userName": "Ankit kumar sinha",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVM3IIfmEF24xpfbgCk5oEGuCYBBZH7dbrc_8T66tBiay-FYUVL",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJWZtL4B0qsrOKrS4qjXCNVyE3A6ktnYnKGOHe2DuDO_d5J628=mo",
     "date": "2026-11-06T12:15:58.270Z",
     "score": 5,
     "scoreText": "5",
@@ -6519,7 +6596,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXHtkvHF1xdJpqiXWJkeKmZF-6V4etbXqDbhRwfZZ3QyOZqhZlv",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVpjA2vUCWOCrhbRkdp0aqB4nR8yeaG1fnPiHwR29sfE9pkNmM6",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -7859,7 +7936,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -19599,57 +19676,6 @@
     "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=442e7277-c9ef-46ee-b424-a86e91ee342c",
     "title": null,
     "text": "clean and convenient app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "bfd07997-d35c-41b4-9f52-2d42a1d5654d",
-    "userName": "Mani Kanta",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK6ZLuXFeHFX4559LjdTuAxTW6z2xGlACym0r3pjvRn3uvzIQ=mo",
-    "date": "2026-07-24T06:03:10.492Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=bfd07997-d35c-41b4-9f52-2d42a1d5654d",
-    "title": null,
-    "text": "Easy to understand and navigate to features... over all user friendly interface... Nice.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 1,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "1b9de328-01d0-419d-be17-2f50535dfd47",
-    "userName": "Ugama Gowda",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIUox3zXc8G2TFBZfkXccAzaGNvJqh1jEW81PBm6OuUlUyFfw=mo",
-    "date": "2026-07-24T00:09:55.905Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1b9de328-01d0-419d-be17-2f50535dfd47",
-    "title": null,
-    "text": "worst experience ..delay in application , booking difficult",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.15.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "9dd4ac02-19d4-4650-9a90-f510b523e0ab",
-    "userName": "Antony Peter",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVqEHT_zSZqDwgBJyz3UJ9KwRrLziCDejnM-wa9JmQG9FkoLcY7Gg",
-    "date": "2026-07-23T20:38:58.177Z",
-    "score": 2,
-    "scoreText": "2",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9dd4ac02-19d4-4650-9a90-f510b523e0ab",
-    "title": null,
-    "text": "Please stop excessively notifying for Play Store reviews after every ride. It's wasting user time by repeated clicks.",
     "replyDate": null,
     "replyText": null,
     "version": "12.16.0",
