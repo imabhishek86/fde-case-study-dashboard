@@ -1,5 +1,116 @@
 [
   {
+    "id": "6d306eff-47d8-4d84-9f15-a94fc3bfe7a7",
+    "userName": "Thanga Manickam M",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIh_ZLDpcV3AW6KRDDpkRmG50iQz3SiDvPHvoNfmjAn67AqHg=mo",
+    "date": "2026-12-24T01:27:58.389Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=6d306eff-47d8-4d84-9f15-a94fc3bfe7a7",
+    "title": null,
+    "text": "The new feature to hide otp and show only for few seconds is very annoying. They should leave the seat belt check responsibility to the driver and not annoy users by hiding Otp. I am not able to access otp in car because of basement network issues and I am not able to keep it open when I have network because of timeout.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_phase1_reduced_sized_maps",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_never_display_inappropriate_ads",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_map_based_search",
+        "rating": 3
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "f469eb00-4fb8-4225-90f9-e6525dae7d81",
+    "userName": "Ameeroedeen Williams",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKaFyYv8hxCoCd7lGkEp2bLGQmfoc1ZkqqfPtMhnfK4r0luSw=mo",
+    "date": "2026-12-23T23:52:21.896Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f469eb00-4fb8-4225-90f9-e6525dae7d81",
+    "title": null,
+    "text": "I like ts, low-key useful for work ngl",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_ads_presence",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_visual_appeal",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "5e24a5c8-7152-4e31-8c2a-7e04a89af334",
+    "userName": "Harshavardhana C R",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW64ynmKS9AdbMZHzpl8_BCV4T1PSqX6m8Vgih2HACIKzl9N4Du",
+    "date": "2026-12-23T19:57:05.649Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=5e24a5c8-7152-4e31-8c2a-7e04a89af334",
+    "title": null,
+    "text": "notification tone need to be changed for this app only",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "973447b9-8262-4fe5-8cab-648d93d9108d",
+    "userName": "Y R",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocL3bLlQU32xopvXiwItHJqNWMHdt71CdQKlOpIzQ1wivqULNA=mo",
+    "date": "2026-12-23T18:42:29.289Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=973447b9-8262-4fe5-8cab-648d93d9108d",
+    "title": null,
+    "text": "perfect",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "fb530142-efa7-4dda-b2e1-c5323af77fe1",
+    "userName": "Durga y",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJ77hBL6HpqTi5f9SRUmk1QIR8C1_RH27AN2mGOeeL5FVfmvg=mo",
+    "date": "2026-12-23T15:37:23.648Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=fb530142-efa7-4dda-b2e1-c5323af77fe1",
+    "title": null,
+    "text": "everything good",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "11872344-fdaf-4881-b640-d11792f1a4ba",
     "userName": "B_30_Neeraj Singh",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjX-xID5xjF046FXaQPZTKEVr2YNJE4ERJmnvIh4jAzOGbiUM4Ip",
@@ -6596,7 +6707,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVpjA2vUCWOCrhbRkdp0aqB4nR8yeaG1fnPiHwR29sfE9pkNmM6",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWk8NydiZifShjNsMFLCluOOXBL7DBZSnvZ0DWhNgw92uyqgGIK",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -19594,91 +19705,6 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.14.1",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "ae1d3e41-e481-4c1e-ac8f-633cef5a35bb",
-    "userName": "Neha Das",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJ3cdl6ezMWkiAVQOapPrdM5h4z8PewdNzNMhQwfCTjDLgk5A=mo",
-    "date": "2026-07-25T23:33:43.527Z",
-    "score": 2,
-    "scoreText": "2",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ae1d3e41-e481-4c1e-ac8f-633cef5a35bb",
-    "title": null,
-    "text": "The worst app at least provides cab number",
-    "replyDate": null,
-    "replyText": null,
-    "version": null,
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "01a2771b-5f70-4893-b7ac-04116943221a",
-    "userName": "Sahil Kokane",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocItaUmhqHyvRLSnNRtBuV52MNG_ybrFxcWAi5G2FQq4jqv4zsvn=mo",
-    "date": "2026-07-25T19:22:43.324Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=01a2771b-5f70-4893-b7ac-04116943221a",
-    "title": null,
-    "text": "take too much time to load an application",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "941413fc-5acc-40b6-ad2c-32166b34bd55",
-    "userName": "shiva kumar vsk",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXYpZNv3Duku6TjgcOH4cxvDk4-ECp5QE0-789cSjl60PVs7oc",
-    "date": "2026-07-25T12:06:27.452Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=941413fc-5acc-40b6-ad2c-32166b34bd55",
-    "title": null,
-    "text": "good app.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "e4a0dba4-4ddd-42a2-a339-1fc37d8d3be7",
-    "userName": "Manjunatha G",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKnCNo2LKf796-TDv_tiVyIjg0EzaXV0q-7zsX5x4vECu3_=mo",
-    "date": "2026-07-24T16:25:14.570Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e4a0dba4-4ddd-42a2-a339-1fc37d8d3be7",
-    "title": null,
-    "text": "easy to use",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "442e7277-c9ef-46ee-b424-a86e91ee342c",
-    "userName": "Naga Sai Siva Shankar",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUHzuc45F9BBOZV7eTr9QniVMcTLuwE8FBlvekSlqJOoZuCySJG9Q",
-    "date": "2026-07-24T14:48:52.405Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=442e7277-c9ef-46ee-b424-a86e91ee342c",
-    "title": null,
-    "text": "clean and convenient app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
     "thumbsUp": 0,
     "criterias": [],
     "collectedSort": "NEWEST"
