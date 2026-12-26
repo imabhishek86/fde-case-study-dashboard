@@ -1,5 +1,61 @@
 [
   {
+    "id": "40296c77-7118-48b5-bbfd-359d30681d68",
+    "userName": "Subhojit",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIAtNaD2JgC6J-SqP_mmcoSVXkQtywJQS3wD-JiHqNdaV6-aw=mo",
+    "date": "2026-12-25T07:11:35.200Z",
+    "score": 4,
+    "scoreText": "4",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=40296c77-7118-48b5-bbfd-359d30681d68",
+    "title": null,
+    "text": "Accuracy is low",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.12.3",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "7f5639a6-be53-4f49-8d1e-c37a5a5b35c3",
+    "userName": "Mohammad Azhan",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWd5nwW3krr5sk4QNcToF9ExXHEfX1MeUj-feNOQ9of3Nn18RWM",
+    "date": "2026-12-24T16:07:25.171Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7f5639a6-be53-4f49-8d1e-c37a5a5b35c3",
+    "title": null,
+    "text": "super convinent.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "da3ae9b8-0056-4b6f-a24b-3f8260c641ef",
+    "userName": "Hazeena Salahuddin",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKNfXWVw50jqwMB9NOVtiz9y60NBEW3v5yBGm-YNzWDTCShkg=mo",
+    "date": "2026-12-24T11:27:55.603Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=da3ae9b8-0056-4b6f-a24b-3f8260c641ef",
+    "title": null,
+    "text": "wrost experience",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "6d306eff-47d8-4d84-9f15-a94fc3bfe7a7",
     "userName": "Thanga Manickam M",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIh_ZLDpcV3AW6KRDDpkRmG50iQz3SiDvPHvoNfmjAn67AqHg=mo",
@@ -16376,8 +16432,8 @@
   },
   {
     "id": "c8dd8ff6-e11d-4820-801f-67e4055ac1bc",
-    "userName": "Dinesh Bomma",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVo17gfUpqwthIkc82sgM4lpZUcHKCqmTxad7qFcucoBhvpg955yA",
+    "userName": "Dinesh",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK9Ff55HUt_J6DrnzjKJj8Rb-FHLaSkJNzMdFQgyIKx1sbPAYqy=mo",
     "date": "2026-08-14T17:54:31.789Z",
     "score": 1,
     "scoreText": "1",
@@ -19641,70 +19697,6 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "dfaa45a3-bc67-49cf-9607-3780c318720f",
-    "userName": "Deepak Pandit",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK0v3P7UxqzNYEdRoHykIzMTT0MzYp_M_afJehWB4LxX7xxe6Pn=mo",
-    "date": "2026-07-26T20:02:21.265Z",
-    "score": 4,
-    "scoreText": "4",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=dfaa45a3-bc67-49cf-9607-3780c318720f",
-    "title": null,
-    "text": "super",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "fa4a5509-c59f-4e3a-b645-ef47b9b2a077",
-    "userName": "Yogesh Rajput",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXrBK4eKo63iPjv3I_JmV0zt2ZqwFhelXo2281eJvfjBPnMZIWq",
-    "date": "2026-07-26T19:09:24.760Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=fa4a5509-c59f-4e3a-b645-ef47b9b2a077",
-    "title": null,
-    "text": "good 👍",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_battery_heat",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_usability",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_ads_frequency",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "53594f03-5a14-4d78-9b62-cd868b341a20",
-    "userName": "KK MANDAL",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVeffIYry2TmnA6KoI4bMOnddkxVInc70aLkcTuGTOPnWlVLip6",
-    "date": "2026-07-26T11:31:17.280Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=53594f03-5a14-4d78-9b62-cd868b341a20",
-    "title": null,
-    "text": "It's a good experience",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.14.1",
     "thumbsUp": 0,
     "criterias": [],
     "collectedSort": "NEWEST"
