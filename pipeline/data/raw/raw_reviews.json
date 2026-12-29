@@ -1,5 +1,65 @@
 [
   {
+    "id": "0592d723-1ce3-4c21-b1bc-df4c684d55a4",
+    "userName": "Zander Ravell",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWnW8RRBhOiZJfsGxueRXBbj_RucnqQOL1vt6dWXKAPEXmAfrM",
+    "date": "2026-12-28T09:15:25.321Z",
+    "score": 2,
+    "scoreText": "2",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=0592d723-1ce3-4c21-b1bc-df4c684d55a4",
+    "title": null,
+    "text": "Too fidgety. Everything shouldn’t be the end user’s job to fill out. Why am I signing in on the driver’s phone when I get in the cab? I should be able to do that from my own phone.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_stability",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_usability",
+        "rating": 3
+      },
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "b1a3d8c9-4775-446d-a8e4-0a05d60518d5",
+    "userName": "Suman venkata",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJkkufX4gQeFVZbLcfhBsma8DVN-fHLx7GyZZ52FNVHEZKb_A=mo",
+    "date": "2026-12-27T15:25:22.610Z",
+    "score": 2,
+    "scoreText": "2",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=b1a3d8c9-4775-446d-a8e4-0a05d60518d5",
+    "title": null,
+    "text": "not useful for managers to approve requests",
+    "replyDate": null,
+    "replyText": null,
+    "version": null,
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_intrusiveness",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "40296c77-7118-48b5-bbfd-359d30681d68",
     "userName": "Subhojit",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIAtNaD2JgC6J-SqP_mmcoSVXkQtywJQS3wD-JiHqNdaV6-aw=mo",
@@ -13604,8 +13664,8 @@
   },
   {
     "id": "f4c19c4b-fce5-4a9e-8668-720a9e938297",
-    "userName": "Bapan Das",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWOAL5_CYaG8kK-J0etuLR99gpJYWw6hgd8KBFvNj8HooFQhtw",
+    "userName": "A Google user",
+    "userImage": "https://play-lh.googleusercontent.com/EGemoI2NTXmTsBVtJqk8jxF9rh8ApRWfsIMQSt2uE4OcpQqbFu7f7NbTK05lx80nuSijCz7sc3a277R67g",
     "date": "2026-09-03T01:41:10.243Z",
     "score": 5,
     "scoreText": "5",
@@ -19665,40 +19725,6 @@
         "rating": 1
       }
     ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "59732679-23f6-4a13-9d37-6e3e9045db36",
-    "userName": "Dhiraj lata",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocISXwxZ4TWnGPN9XkPTb3l6KjrEfifnGNfQGu-aFZvcIo1k4Q=mo",
-    "date": "2026-07-27T01:34:12.480Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=59732679-23f6-4a13-9d37-6e3e9045db36",
-    "title": null,
-    "text": "safe ride",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "e6c6f983-ce8f-4b45-915f-a2cc27ccf9e2",
-    "userName": "Debmalya Debnath",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUdw0d-g2obtpHXrspejz6OXsaK8y8WQI8iNOw5EApaXPfFolKZ",
-    "date": "2026-07-26T23:38:41.530Z",
-    "score": 4,
-    "scoreText": "4",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e6c6f983-ce8f-4b45-915f-a2cc27ccf9e2",
-    "title": null,
-    "text": "good app, smooth functioning, not faced issues for the time being",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
     "collectedSort": "NEWEST"
   }
 ]
