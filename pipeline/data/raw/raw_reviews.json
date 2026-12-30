@@ -1,5 +1,48 @@
 [
   {
+    "id": "660fdd5b-0f54-4e73-8bbd-cc98f410b4c0",
+    "userName": "Lalit Mulchandani",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV1irglIGWGp_yC5NQA6vyJ4YkEgLM0leJYYq-8eUxAVOvSSQ",
+    "date": "2026-12-29T02:02:44.174Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=660fdd5b-0f54-4e73-8bbd-cc98f410b4c0",
+    "title": null,
+    "text": "easy to use and navigate",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_never_display_ads_experience",
+        "rating": null
+      },
+      {
+        "criteria": "vaf_never_display_ease_of_use",
+        "rating": null
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "9850c688-9377-4e09-a7de-ae1ba2ea4a59",
+    "userName": "Darla Manohar",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKjMO1Fl5XEcmLJe_e2dwj3NFSV5Btczkf-2WtY2hvPt0cAfg=mo",
+    "date": "2026-12-28T16:30:53.485Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=9850c688-9377-4e09-a7de-ae1ba2ea4a59",
+    "title": null,
+    "text": "good one",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "0592d723-1ce3-4c21-b1bc-df4c684d55a4",
     "userName": "Zander Ravell",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWnW8RRBhOiZJfsGxueRXBbj_RucnqQOL1vt6dWXKAPEXmAfrM",
@@ -6823,7 +6866,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWk8NydiZifShjNsMFLCluOOXBL7DBZSnvZ0DWhNgw92uyqgGIK",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW-Om-Zw3KZPSbMsnQv2M9mPw7XND0iQsHB5QBaeUIE85kMT-Lu",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -7008,7 +7051,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -8999,7 +9042,7 @@
     "replyDate": null,
     "replyText": null,
     "version": "12.19.0",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "criterias": [],
     "collectedSort": "NEWEST"
   },
@@ -19665,66 +19708,6 @@
     "version": "12.16.0",
     "thumbsUp": 0,
     "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "e0fb7f11-f12c-4c4a-b66e-2ad532e3b762",
-    "userName": "Alejandra Martinez",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJcOfPdrphGu36s9ZBZsABxUOT9Eh_3_gz37gx1QSsj56GmFg=mo",
-    "date": "2026-07-27T07:25:58.708Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e0fb7f11-f12c-4c4a-b66e-2ad532e3b762",
-    "title": null,
-    "text": "Excellent service!",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_ads_presence",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_ads_intrusiveness",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_visual_appeal",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "95765c78-37e6-435b-9753-498dbaa9b030",
-    "userName": "sudhakar P N sudhakar",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJtOYtaDT_B8vWA96UUYD_f29j6zE972gckl42OSmBScw2hi9o=mo",
-    "date": "2026-07-27T02:30:47.422Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=95765c78-37e6-435b-9753-498dbaa9b030",
-    "title": null,
-    "text": "Working fine",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_battery_heat",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_ads_frequency",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_stability",
-        "rating": 1
-      }
-    ],
     "collectedSort": "NEWEST"
   }
 ]
