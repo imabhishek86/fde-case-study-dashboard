@@ -1,5 +1,74 @@
 [
   {
+    "id": "83226641-9f3c-4a73-9c93-a284fc5228e2",
+    "userName": "Aviral Pandey",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXKHAMRbKQdivum1N8PjUcQAAXUlnErooNcZwbOVNmqYcZitXHM",
+    "date": "2026-12-30T04:50:05.915Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=83226641-9f3c-4a73-9c93-a284fc5228e2",
+    "title": null,
+    "text": "Rude staff. Keeps calling back to back even if answered once.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "6e7b1c5f-be23-4302-9c92-5950829a1db9",
+    "userName": "Franklin Roux",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUx4-MuZF-OaoOmUwycD4K330HYbPymqkkdTk3uGuKQOoxpnK7YAw",
+    "date": "2026-12-29T22:54:25.656Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=6e7b1c5f-be23-4302-9c92-5950829a1db9",
+    "title": null,
+    "text": "exceptional application",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_ads_presence",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_battery_efficiency",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "cfeefcd6-4ca5-4663-8f37-db2a9047af89",
+    "userName": "Sakshi Jha",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV7crzgA03uLEoEKK3QIxyQ9bocdL8qGDiob2eUXjyINKFmKkpNdw",
+    "date": "2026-12-29T14:32:55.587Z",
+    "score": 4,
+    "scoreText": "4",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cfeefcd6-4ca5-4663-8f37-db2a9047af89",
+    "title": null,
+    "text": "ok ok",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.25.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_ads_frequency",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "660fdd5b-0f54-4e73-8bbd-cc98f410b4c0",
     "userName": "Lalit Mulchandani",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV1irglIGWGp_yC5NQA6vyJ4YkEgLM0leJYYq-8eUxAVOvSSQ",
@@ -6866,7 +6935,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW-Om-Zw3KZPSbMsnQv2M9mPw7XND0iQsHB5QBaeUIE85kMT-Lu",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWRNRW5CBYpk6FXsMoDC15vxDcLYRtox3ii2kTeZsqdkTM6ue-h",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -14192,23 +14261,6 @@
     "collectedSort": "NEWEST"
   },
   {
-    "id": "da4ad9ad-acbe-4600-8d32-46883fab9fdd",
-    "userName": "Prashant Joseph (Pat)",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIB9w_FPI2bwjIRC02_gpnvOV3auZNK_KzzxAbBmH3Lj8fr=mo",
-    "date": "2026-08-31T14:52:22.189Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=da4ad9ad-acbe-4600-8d32-46883fab9fdd",
-    "title": null,
-    "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.18.0",
-    "thumbsUp": 2,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
     "id": "1c00ef7d-0246-45bb-bdcb-4679d5c6c12a",
     "userName": "harikrishna harikrishna",
     "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIRgAoKECAnIGafxWiCG6BGNutvFfoLvz1SyMzjnr35-jX_9A=mo",
@@ -19674,40 +19726,6 @@
         "rating": 1
       }
     ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "1111881f-6cd5-4096-ab07-2ab747e098e9",
-    "userName": "MadhuSudhanReddy Dabbu",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJreKxqtUk39lMmxjDmR47k25bQ9kmR1PKwUVy4bxtBBZ30rw=mo",
-    "date": "2026-07-27T12:39:02.374Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=1111881f-6cd5-4096-ab07-2ab747e098e9",
-    "title": null,
-    "text": "good app",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "50c50294-38c3-4c13-b8f3-6a794f79b1fe",
-    "userName": "Shashank Bhatnagar",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUWZ_TenHLRm0Wnkt75ac_o8GHEiJ_gObSiVpKYCPYgpfLbEO6q",
-    "date": "2026-07-27T10:20:32.300Z",
-    "score": 2,
-    "scoreText": "2",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=50c50294-38c3-4c13-b8f3-6a794f79b1fe",
-    "title": null,
-    "text": "I found the app to be buggy and the features to quite inflexible to user feedback.",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
     "collectedSort": "NEWEST"
   }
 ]

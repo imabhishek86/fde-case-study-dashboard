@@ -1,5 +1,50 @@
 [
   {
+    "id": "83226641-9f3c-4a73-9c93-a284fc5228e2",
+    "userName": "Aviral Pandey",
+    "rating": 1,
+    "text": "Rude staff. Keeps calling back to back even if answered once.",
+    "cleanedText": "Rude staff. Keeps calling back to back even if answered once.",
+    "textLength": 61,
+    "ratingCategory": "negative",
+    "date": "2026-12-30T04:50:05.915Z",
+    "reviewDate": "2026-12-30",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.26.0",
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "6e7b1c5f-be23-4302-9c92-5950829a1db9",
+    "userName": "Franklin Roux",
+    "rating": 5,
+    "text": "exceptional application",
+    "cleanedText": "exceptional application",
+    "textLength": 23,
+    "ratingCategory": "positive",
+    "date": "2026-12-29T22:54:25.656Z",
+    "reviewDate": "2026-12-29",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.26.0",
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "cfeefcd6-4ca5-4663-8f37-db2a9047af89",
+    "userName": "Sakshi Jha",
+    "rating": 4,
+    "text": "ok ok",
+    "cleanedText": "ok ok",
+    "textLength": 5,
+    "ratingCategory": "positive",
+    "date": "2026-12-29T14:32:55.587Z",
+    "reviewDate": "2026-12-29",
+    "reviewMonth": "2026-12",
+    "thumbsUpCount": 0,
+    "version": "12.25.0",
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "660fdd5b-0f54-4e73-8bbd-cc98f410b4c0",
     "userName": "Lalit Mulchandani",
     "rating": 5,
@@ -10785,21 +10830,6 @@
     "collectedSort": "NEWEST"
   },
   {
-    "id": "da4ad9ad-acbe-4600-8d32-46883fab9fdd",
-    "userName": "Prashant Joseph (Pat)",
-    "rating": 1,
-    "text": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
-    "cleanedText": "There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug",
-    "textLength": 295,
-    "ratingCategory": "negative",
-    "date": "2026-08-31T14:52:22.189Z",
-    "reviewDate": "2026-08-31",
-    "reviewMonth": "2026-08",
-    "thumbsUpCount": 2,
-    "version": "12.18.0",
-    "collectedSort": "NEWEST"
-  },
-  {
     "id": "1c00ef7d-0246-45bb-bdcb-4679d5c6c12a",
     "userName": "harikrishna harikrishna",
     "rating": 5,
@@ -14967,36 +14997,6 @@
     "reviewMonth": "2026-07",
     "thumbsUpCount": 0,
     "version": "Unspecified",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "1111881f-6cd5-4096-ab07-2ab747e098e9",
-    "userName": "MadhuSudhanReddy Dabbu",
-    "rating": 5,
-    "text": "good app",
-    "cleanedText": "good app",
-    "textLength": 8,
-    "ratingCategory": "positive",
-    "date": "2026-07-27T12:39:02.374Z",
-    "reviewDate": "2026-07-27",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 0,
-    "version": "12.16.0",
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "50c50294-38c3-4c13-b8f3-6a794f79b1fe",
-    "userName": "Shashank Bhatnagar",
-    "rating": 2,
-    "text": "I found the app to be buggy and the features to quite inflexible to user feedback.",
-    "cleanedText": "I found the app to be buggy and the features to quite inflexible to user feedback.",
-    "textLength": 82,
-    "ratingCategory": "negative",
-    "date": "2026-07-27T10:20:32.300Z",
-    "reviewDate": "2026-07-27",
-    "reviewMonth": "2026-07",
-    "thumbsUpCount": 0,
-    "version": "12.16.0",
     "collectedSort": "NEWEST"
   }
 ]
