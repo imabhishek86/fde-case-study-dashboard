@@ -1,5 +1,82 @@
 [
   {
+    "id": "804c2a84-ea58-44b1-b5b6-ed0af5680005",
+    "userName": "pranjali shukla",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLOB8t6wgu34s4J0_-X0Wo1rJL8lfoJ1ttYSrFkmAqWxl5VtrF1=mo",
+    "date": "2026-12-30T22:18:48.967Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=804c2a84-ea58-44b1-b5b6-ed0af5680005",
+    "title": null,
+    "text": "it's safe even during night shift",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "4271c67d-d25d-4bc8-af27-fdd5e9d3b798",
+    "userName": "Rahul Thakur",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWpTCcSEHH4dvmUr3mbJWy41jYKN9ipIO18FSaG5J1kuDxEgqLi",
+    "date": "2026-12-30T15:37:16.110Z",
+    "score": 1,
+    "scoreText": "1",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4271c67d-d25d-4bc8-af27-fdd5e9d3b798",
+    "title": null,
+    "text": "Worst App , Worst Service 🤢.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_stability",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_visual_appeal",
+        "rating": 2
+      },
+      {
+        "criteria": "vaf_app_quality_battery_efficiency",
+        "rating": 1
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
+    "id": "e44307df-c000-47c9-81eb-b8a44ca8c59f",
+    "userName": "KISHAN PAL YADAV",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUK7FAgyHnzZooMfn4x_PZioIOk17bsiIQlWgDGoucAnC5sAIYj",
+    "date": "2026-12-30T10:16:13.437Z",
+    "score": 5,
+    "scoreText": "5",
+    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e44307df-c000-47c9-81eb-b8a44ca8c59f",
+    "title": null,
+    "text": "Well managed application.",
+    "replyDate": null,
+    "replyText": null,
+    "version": "12.26.0",
+    "thumbsUp": 0,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_performance",
+        "rating": 1
+      },
+      {
+        "criteria": "vaf_app_quality_battery_efficiency",
+        "rating": 3
+      },
+      {
+        "criteria": "vaf_app_quality_ads_presence",
+        "rating": 2
+      }
+    ],
+    "collectedSort": "NEWEST"
+  },
+  {
     "id": "83226641-9f3c-4a73-9c93-a284fc5228e2",
     "userName": "Aviral Pandey",
     "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXKHAMRbKQdivum1N8PjUcQAAXUlnErooNcZwbOVNmqYcZitXHM",
@@ -1291,7 +1368,7 @@
   {
     "id": "27e7c923-c539-4107-9e3f-b511a452d551",
     "userName": "N HARIKA",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWjP6qmNLqk7BmxV4eKqT5M0hLE_qwnwT52XA1Gl_NEcgCeaD6K",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXEC8R58Cn9lFmIEmvgZcvZLpxZIzKyI3fiDaRlTZyMJUw0JJhrDQ",
     "date": "2026-12-07T18:52:41.378Z",
     "score": 5,
     "scoreText": "5",
@@ -6935,7 +7012,7 @@
   {
     "id": "8f93a060-37bd-41d9-8e1c-2f344294ab87",
     "userName": "Akash Barua",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWRNRW5CBYpk6FXsMoDC15vxDcLYRtox3ii2kTeZsqdkTM6ue-h",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXoLae0FPDteqevCLGY0_3UfPfksIr7IqXzZQEoj4zSnX1qOXSd",
     "date": "2026-10-18T13:02:56.442Z",
     "score": 5,
     "scoreText": "5",
@@ -19649,83 +19726,6 @@
     "version": "12.16.0",
     "thumbsUp": 0,
     "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "cf07b69f-3b30-44a2-b86c-01098b1a0909",
-    "userName": "Prashant Bhor",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJQGiXtyPTn83tEaD11wkmyQ3gP0BhMHL5FszvThBhNJZ48Ig=mo",
-    "date": "2026-07-28T02:07:06.800Z",
-    "score": 5,
-    "scoreText": "5",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=cf07b69f-3b30-44a2-b86c-01098b1a0909",
-    "title": null,
-    "text": "very good",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_battery_efficiency",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_battery_heat",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_performance",
-        "rating": 1
-      }
-    ],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "a2606d7b-6689-4224-9481-829dab688779",
-    "userName": "Deepanshu Sharma",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUh7xloGwqgC5NMdWJN8XL0AucQ8Y0Xlka1CG3ZkAIKbYP59gpx",
-    "date": "2026-07-27T23:33:36.800Z",
-    "score": 1,
-    "scoreText": "1",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a2606d7b-6689-4224-9481-829dab688779",
-    "title": null,
-    "text": "one of the worst applications I have ever used",
-    "replyDate": null,
-    "replyText": null,
-    "version": "12.16.0",
-    "thumbsUp": 0,
-    "criterias": [],
-    "collectedSort": "NEWEST"
-  },
-  {
-    "id": "576e98ad-71d5-43e9-8d8e-291d7b5d4966",
-    "userName": "Kv Tharvesh 9337",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXALxc0qWdjqXIvUYAuyG5wrPJGQY2qhvBO-OMFYNDK0piJo8Nz",
-    "date": "2026-07-27T19:02:50.250Z",
-    "score": 3,
-    "scoreText": "3",
-    "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=576e98ad-71d5-43e9-8d8e-291d7b5d4966",
-    "title": null,
-    "text": "Improve easier UI designs for cab booking, add a dark theme too, and add an option to modify the booking.",
-    "replyDate": null,
-    "replyText": null,
-    "version": null,
-    "thumbsUp": 0,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_ads_intrusiveness",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_battery_efficiency",
-        "rating": 3
-      },
-      {
-        "criteria": "vaf_app_quality_stability",
-        "rating": 1
-      }
-    ],
     "collectedSort": "NEWEST"
   }
 ]
